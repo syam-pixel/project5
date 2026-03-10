@@ -23,7 +23,7 @@ export default class App extends Component {
               <CourseCard data={data}/>
             ))}
           </div>
-          <div className='footer'>Copyright@2026. All rights reserved. -sruthi.k- KLU </div>
+          <div className='footer'>Copyright@2026. All rights reserved. -syamala- KLU </div>
         </div>
       </div>
     )
