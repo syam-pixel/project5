@@ -17,7 +17,7 @@ export default class App extends Component {
     return (
       <div>
         <div className='app'>
-          <div className='header'>Course Catalog-2500080253. sruthi.k</div>
+          <div className='header'>Course Catalog-2500080173. p.sasya syamala</div>
           <div className='section'>
             {courses.map((data)=>(
               <CourseCard data={data}/>
